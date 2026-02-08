@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "player-tracker",
+  "version": "0.1.0",
+  "name": "Player Tracker",
+  "description": "Shows nearby players and their distances",
+  "authors": [
+    "itsba"
+  ],
+  "contact": {
+    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+  },
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.playertracker.playertracker.AddonTemplate"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "225,25,25",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["1.21.1"],
+    "meteor-client": "*"
+  }
+}
